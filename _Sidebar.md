@@ -2,9 +2,10 @@
 ### [프로젝트 소개](#)
 
 ## 핵심 경험
+
 ## 개발 문서
 <details>
-  <summary>💻 개발 일지</summary>
+  <summary<strong>💻 개발 일지</strong></summary>
 
   - <a href="">개발 학습장 링크1</a>
   - <a href="">개발 학습장 링크2</a>
@@ -12,7 +13,7 @@
 </details>
 
 <details>
-  <summary>📖 학습 공유</summary>
+  <summary><strong>📖 학습 공유</strong></summary>
 
   - <a href="">개선 사항 링크1</a>
   - <a href="">개선 사항 링크2</a>
