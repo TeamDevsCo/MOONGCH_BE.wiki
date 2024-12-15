@@ -15,7 +15,7 @@
 
 ## 팀 문화
 #### [👫 팀원 소개](https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%EC%BD%94%EB%93%9C%EC%BB%A8%EB%B2%A4%EC%85%98)
-#### [👨‍💻 코드 컨벤션](https://www.naver.com)
+#### [👨‍💻 코드 컨벤션](https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%E2%9C%A8-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 #### [🌱 커밋 컨벤션](https://www.naver.com)
 #### [🌿 브랜치 전략](https://www.naver.com)
 #### [📋 이슈 및 PR 템플릿](https://www.naver.com)
