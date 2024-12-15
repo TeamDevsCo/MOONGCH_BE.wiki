@@ -1,4 +1,4 @@
-## 1) 커밋 메세지 템플릿 등록하기 (.gitmessage.txt)
+## 1. 커밋 메세지 템플릿 등록하기 (.gitmessage.txt)
 
 > 커밋 메시지 템플릿을 미리 등록 해놓으면 커밋 메세지 작성시 이모지를 일일이 찾지않아도 되고, 어떤 이모지가 어떤 기능을 의미하는지 한 눈에 쉽게 파악할 수 있습니다.
 
@@ -32,7 +32,7 @@ git config --global commit.template .gitmessage.txt
 ``` 
 <img src="https://github.com/user-attachments/assets/27890023-5160-40bc-b7fd-3fece6e10f25" style="margin:0;width:400px"/>
 
-## 2) 커밋 컨벤션 등록하기 (commit-msg)
+## 2. 커밋 컨벤션 등록하기 (commit-msg)
 
 > 커밋 메시지도 코드 컨벤션처럼 팀의 규칙을 따르도록 Git Hook을 활용하여 커밋 컨벤션을 강제화하고 있습니다. 이를 통해 팀원들이 일관된 형식으로 커밋 메시지를 작성하도록 지원하며, 협업의 효율성과 코드 변경 내역의 가독성을 높이고자 합니다.
 
