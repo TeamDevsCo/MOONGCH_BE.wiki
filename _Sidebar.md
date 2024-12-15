@@ -1,4 +1,7 @@
-## 개발 문서
+## 🌟 프로젝트 소개
+
+## 💡 핵심 경험
+## 📚 개발 문서
 <details>
   <summary>💻 개발 일지</summary>
 
@@ -15,7 +18,7 @@
   - <a href="">개선 사항 링크3</a>
 </details>
 
-## 팀 문화
+## 🧑‍🧑‍🧒‍🧒 팀 문화
 #### [👫 팀원 소개]()
 #### [👨‍💻 코드 컨벤션](https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%E2%9C%A8-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 #### [🌱 Git 컨벤션](https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%E2%9C%A8-Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
