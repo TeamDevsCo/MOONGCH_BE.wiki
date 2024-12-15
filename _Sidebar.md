@@ -1,16 +1,18 @@
 ## 개발 문서
 <details>
-  <summary>💻 개발 일지</summary><br/>
-  - <a href="">개발 학습장 링크1</a><br/><br/>
-  - <a href="">개발 학습장 링크2</a><br/><br/>
-  - <a href="">개발 학습장 링크3</a><br/><br/>
+  <summary>💻 개발 일지</summary>
+
+  - <a href="">개발 학습장 링크1</a>
+  - <a href="">개발 학습장 링크2</a>
+  - <a href="">개발 학습장 링크3</a>
 </details>
 
 <details>
   <summary>📖 학습 공유</summary>
-  <a href="">개선 사항 링크1</a><br/>
-  <a href="">개선 사항 링크2</a><br/>
-  <a href="">개선 사항 링크3</a><br/>
+
+  - <a href="">개선 사항 링크1</a>
+  - <a href="">개선 사항 링크2</a>
+  - <a href="">개선 사항 링크3</a>
 </details>
 
 ## 팀 문화
