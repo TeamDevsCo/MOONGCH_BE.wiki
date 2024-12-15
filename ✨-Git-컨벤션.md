@@ -4,7 +4,7 @@
 
 - ``.gitmessage.txt`` 을 프로젝트 루트에 등록해놓는다.
 <details>
-  <summary>.gitmessage.txt 내용 확인하기</summary>
+  <summary>➡️ .gitmessage.txt 내용 확인하기</summary>
 
 ``` java
 ✨
@@ -39,7 +39,7 @@ git config --global commit.template .gitmessage.txt
 - 커밋 메시지 제목 앞에 ``✨|🐛|⬆️|📝|♻️|🧪|🩹|💄|🚧`` 외에 다른 이모지, 텍스트, 공백이 올경우 커밋이 강제로 취소됩니다.
 
 <details>
-  <summary>commit-msg 내용 확인하기</summary>
+  <summary>➡️ commit-msg 내용 확인하기</summary>
 
 ```shell
 #!/bin/bash
