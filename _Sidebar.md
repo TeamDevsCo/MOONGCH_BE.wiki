@@ -1,9 +1,9 @@
 ## 개발 문서
 <details>
   <summary>💻 개발 일지</summary>
-  <a href="">개발 학습장 링크1</a><br/>
-  <a href="">개발 학습장 링크2</a><br/>
-  <a href="">개발 학습장 링크3</a><br/>
+  <a href="">개발 학습장 링크1</a><br/><br/>
+  <a href="">개발 학습장 링크2</a><br/><br/>
+  <a href="">개발 학습장 링크3</a><br/><br/>
 </details>
 
 <details>
