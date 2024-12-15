@@ -5,7 +5,7 @@
 
 ## 개발 문서
 <details>
-  <summary<strong>💻 개발 일지</strong></summary>
+  <summary><strong>💻 개발 일지</strong></summary>
 
   - <a href="">개발 학습장 링크1</a>
   - <a href="">개발 학습장 링크2</a>
