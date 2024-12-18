@@ -446,7 +446,8 @@ check.dependsOn editorconfigCheck // checkstyle이 설정 되어 있을 시, edi
 
 ## 4. IntelliJ 플러그인 checkstyle 설치
 - ``settings > Plugins > checkstyle`` 설치
-- ``settings > Tools > checkstyle 선택
+- ``settings > Tools > checkstyle``  선택
+
 ![image](https://github.com/user-attachments/assets/bcb23dd5-3e22-46b0-b57b-a7845783577c)
 ![image](https://github.com/user-attachments/assets/933806d4-b420-4a21-98fd-93e668b13d54)
 ![image](https://github.com/user-attachments/assets/b24e748e-99ac-4024-ade9-4e35cac2dd45)
