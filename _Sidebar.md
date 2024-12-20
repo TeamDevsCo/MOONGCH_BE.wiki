@@ -15,9 +15,8 @@
 <details>
   <summary><strong>📖 학습 공유</strong></summary>
 
-  - <a href="">개선 사항 링크1</a>
-  - <a href="">개선 사항 링크2</a>
-  - <a href="">개선 사항 링크3</a>
+  - <a href="https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%F0%9F%93%A6-CI-CD-%EC%99%80-DevOps">CI/CD 와 DevOps</a>
+  
 </details>
 
 ## 팀 문화
