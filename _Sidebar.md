@@ -7,9 +7,7 @@
 <details>
   <summary><strong>💻 개발 일지</strong></summary>
 
-  - <a href="">개발 학습장 링크1</a>
-  - <a href="">개발 학습장 링크2</a>
-  - <a href="https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%E3%85%81%E3%84%B9%E3%85%87%E3%85%81%E3%84%B4%E3%85%87">민우의 공부 기록</a>
+  - <a href="">Github Actions 사용기</a>
 </details>
 
 <details>
