@@ -13,7 +13,7 @@
 <details>
   <summary><strong>📖 학습 공유</strong></summary>
 
-  - <a href="https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%F0%9F%93%A6-CI-CD-%EC%99%80-DevOps">CI/CD 와 DevOps</a>
+  - <a href="https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%F0%9F%93%A6-CI-CD-%EC%99%80-DevOps">📦 CI/CD 와 DevOps</a>
   
 </details>
 
