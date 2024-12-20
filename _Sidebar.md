@@ -7,7 +7,7 @@
 <details>
   <summary><strong>💻 개발 일지</strong></summary>
 
-  - <a href="https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%F0%9F%8E%AC-Github-Actions-%EC%82%AC%EC%9A%A9%EA%B8%B0">Github Actions 사용기</a>
+  - <a href="https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki/%F0%9F%8E%AC-Github-Actions-%EC%82%AC%EC%9A%A9%EA%B8%B0">🎬 Github Actions 사용기</a>
 </details>
 
 <details>
