@@ -1,4 +1,4 @@
-## Everyteen
+## Moonch
 ### [🏫 프로젝트 소개](https://github.com/TeamDevsCo/BE_EVERYTEEN/wiki#)
 
 ## 핵심 경험
