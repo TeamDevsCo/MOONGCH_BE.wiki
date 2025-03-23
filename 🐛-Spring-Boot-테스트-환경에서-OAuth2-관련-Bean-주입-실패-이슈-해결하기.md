@@ -20,5 +20,5 @@ Caused by: org.springframework.util.PlaceholderResolutionException: Could not re
 
 ## 🧐 원인 분석
 
-GPT에게 물어본 결과 ``.env`` 파일의 경우 특정 라이브러리
+실제 ``main`` 패키지 안에 코드는 잘 동작이 되는데, ``test`` 코드만 실패가 나는 점이 의심스러웠다. 아니나 다를 까 역시 ``.env`` 를 
 
