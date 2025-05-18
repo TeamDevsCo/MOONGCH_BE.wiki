@@ -448,9 +448,8 @@ check.dependsOn editorconfigCheck // checkstyle이 설정 되어 있을 시, edi
 - ``settings > Plugins > checkstyle`` 설치
 - ``settings > Tools > checkstyle``  선택
 
-![image](https://github.com/user-attachments/assets/bcb23dd5-3e22-46b0-b57b-a7845783577c)
-- browse 클릭후 ``프로젝트 루트 > checkstyle > checkstyle-checker.xml`` 적용
-
+![image](https://github.com/user-attachments/assets/9ae9fec2-3226-4d3a-8d52-23ffaf929840)
+![image](https://github.com/user-attachments/assets/5ae722d1-b6e2-45d3-8838-d4d5122564df)
 ![image](https://github.com/user-attachments/assets/933806d4-b420-4a21-98fd-93e668b13d54)
 ![image](https://github.com/user-attachments/assets/b24e748e-99ac-4024-ade9-4e35cac2dd45)
 ![image](https://github.com/user-attachments/assets/32598f22-fbd9-407f-9c05-4937849b63fa)
