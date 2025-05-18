@@ -427,7 +427,7 @@ tasks.withType(Checkstyle).configureEach {
 }
 
 tasks.named('check') {
-  dependsOn 'checkstyleMain'
+  dependsOn 'checkstyleMain', 'checkstyleTest'
 }
 
 check.dependsOn editorconfigCheck // checkstyle이 설정 되어 있을 시, editorconfigCheck 후 checkstyle 진행
@@ -437,12 +437,12 @@ check.dependsOn editorconfigCheck // checkstyle이 설정 되어 있을 시, edi
    - `.editorconfig` 파일에 정의된 규칙에 따라 코드 스타일 검사
    - 규칙 위반 시 작업 실패
 
-2. **checkstyleMain 작업 실행**  
+2. **checkstyleMain, checkstyleTest 작업 실행**  
    - Checkstyle 규칙(`checkstyle-checker.xml`)에 따라 Java 소스 파일 검사
    - 검사 결과를 XML 파일로 저장
 
 3. **check 작업 실행**  
-   - `check` 작업은 두 작업(`editorconfigCheck → checkstyleMain`)을 순서대로 실행합니다
+   - `check` 작업은 세 작업(`editorconfigCheck → checkstyleMain -> checkstyleTest`)을 순서대로 실행합니다
 
 ## 4. IntelliJ 플러그인 checkstyle 설치
 - ``settings > Plugins > checkstyle`` 설치
